@@ -1,3 +1,5 @@
+> ⚠️ **收敛裁决（2026-12-31）**：本仓为**降级变体（非主线）** — 企业版变体。企业管理面板域主线 = **YYC3-Administration**（旗舰 #5 · 85% 覆盖铁律 · `@yyc3/admin-shared` 路线）。本仓**不承接新功能**，仅维护/存档。详见 `registry/audits/YYC3-企业管理面板五仓收敛裁决-20261231.md`。
+
 <p align="center">
   <img src="public/YYC3-Family-001.png" alt="YYC³ Enterprise Management System — 四源合一智能企业管理平台" width="100%" />
 </p>
